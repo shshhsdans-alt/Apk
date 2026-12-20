@@ -1,0 +1,8 @@
+build/
+*.apk
+*.jks
+
+__pycache__/
+*.pyc
+
+!releases/fc-auto-a12-layout-0.4.apk
